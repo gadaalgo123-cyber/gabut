@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join | Laskar Hijau SMKN 1 Banyuwangi</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body data-page="join" class="inner-page">
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <div class="logo-img">
+                    <img src="images/logo-laskar-hijau.png" alt="Laskar Hijau">
+                </div>
+                <div class="logo-text">
+                    <h1>Laskar Hijau</h1>
+                    <p>SMKN 1 Banyuwangi</p>
+                </div>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="activities.html">Activities</a></li>
+                <li><a href="materials.html">Materials</a></li>
+                <li><a href="join.html" class="active">Join</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+            </ul>
+            <a href="join.html" class="btn btn-primary">Gabung Sekarang</a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Buka menu navigasi">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <section class="hero page-hero">
+        <div class="hero-bg">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <span class="badge"><i class="fas fa-paper-plane"></i> Join Laskar Hijau</span>
+                <h1 class="hero-title">Siap Menjadi Bagian dari Gerakan Hijau?</h1>
+                <p class="hero-description">Halaman ini dikhususkan untuk ajakan bergabung dan formulir pendaftaran calon anggota baru.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <div class="cta-badge"><i class="fas fa-star"></i><span>Jadilah Bagian dari Kami</span></div>
+                <h2 class="cta-title">Siap Menjadi <span class="gradient-text">Laskar Hijau?</span></h2>
+                <p class="cta-description">Bergabunglah dengan kami dan jadilah bagian dari gerakan pecinta dan pelestari lingkungan. Bersama-sama kita belajar menjaga dan melestarikan alam.</p>
+                <div class="cta-features">
+                    <div class="cta-feature"><i class="fas fa-check-circle"></i><span>Belajar tentang lingkungan hidup</span></div>
+                    <div class="cta-feature"><i class="fas fa-check-circle"></i><span>Praktik langsung berbagai materi</span></div>
+                    <div class="cta-feature"><i class="fas fa-check-circle"></i><span>Mewujudkan generasi peduli lingkungan</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="registration" id="formulir">
+        <div class="container">
+            <div class="registration-grid">
+                <div class="registration-form">
+                    <h2>Formulir Pendaftaran</h2>
+                    <p>Isi formulir di bawah ini untuk bergabung dengan Laskar Hijau</p>
+                    <form id="joinForm">
+                        <div class="form-group"><label><i class="fas fa-user"></i> Nama Lengkap</label><input type="text" name="name" required placeholder="Masukkan nama lengkap"></div>
+                        <div class="form-row">
+                            <div class="form-group"><label><i class="fas fa-envelope"></i> Email</label><input type="email" name="email" required placeholder="email@example.com"></div>
+                            <div class="form-group"><label><i class="fas fa-phone"></i> Nomor WhatsApp</label><input type="tel" name="phone" required placeholder="0812xxxxxxx"></div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label><i class="fas fa-book"></i> Kelas</label>
+                                <select name="class" required>
+                                    <option value="">Pilih Kelas</option>
+                                    <option value="X">X (Sepuluh)</option>
+                                    <option value="XI">XI (Sebelas)</option>
+                                    <option value="XII">XII (Dua Belas)</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label><i class="fas fa-book"></i> Jurusan</label>
+                                <select name="major" required>
+                                    <option value="">Pilih Jurusan</option>
+                                    <option value="TKJ">TKJ</option>
+                                    <option value="RPL">RPL</option>
+                                    <option value="Multimedia">Multimedia</option>
+                                    <option value="Akuntansi">Akuntansi</option>
+                                    <option value="Perkantoran">Perkantoran</option>
+                                    <option value="Pemasaran">Pemasaran</option>
+                                    <option value="TKR">TKR</option>
+                                    <option value="TSM">TSM</option>
+                                    <option value="TITL">TITL</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-users"></i> Divisi yang Diminati</label>
+                            <select name="divisi" required>
+                                <option value="">Pilih Divisi</option>
+                                <option value="4R">Sie 4R</option>
+                                <option value="Komposter">Sie Komposter</option>
+                                <option value="Kreatif">Sie Kreatif</option>
+                                <option value="PKWU">Sie PKWU</option>
+                                <option value="Satpol PP">Sie Satpol PP</option>
+                            </select>
+                        </div>
+                        <div class="form-group"><label><i class="fas fa-comment"></i> Motivasi Bergabung</label><textarea name="motivation" rows="4" required placeholder="Ceritakan mengapa kamu ingin bergabung dengan Laskar Hijau..."></textarea></div>
+                        <button type="submit" class="btn btn-primary btn-full"><i class="fas fa-paper-plane"></i>Kirim Pendaftaran</button>
+                    </form>
+                </div>
+
+                <div class="registration-info">
+                    <div class="info-card">
+                        <h3>Informasi</h3>
+                        <div class="info-item"><i class="fas fa-map-marker-alt"></i><div><strong>Lokasi</strong><p>SMKN 1 Banyuwangi</p></div></div>
+                        <div class="info-item"><i class="fas fa-calendar-check"></i><div><strong>Hari Pertemuan</strong><p>Setiap hari Jumat</p></div></div>
+                        <div class="info-item"><i class="fas fa-clock"></i><div><strong>Waktu</strong><p>Sesuai jadwal yang ditentukan</p></div></div>
+                        <div class="info-item"><i class="fas fa-money-bill-wave"></i><div><strong>Kas</strong><p>Iuran kas anggota rutin</p></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="footer-logo-img"><img src="images/logo-laskar-hijau.png" alt="Laskar Hijau"></div>
+                        <div><h3>Laskar Hijau</h3><p>SMKN 1 Banyuwangi</p></div>
+                    </div>
+                    <p class="footer-description">Pasukan pecinta dan pelestari lingkungan. Didirikan 5 Juni 2011 pada Hari Lingkungan Hidup Sedunia.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Menu</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="profile.html">Profile</a></li>
+                        <li><a href="activities.html">Activities</a></li>
+                        <li><a href="materials.html">Materials</a></li>
+                        <li><a href="join.html">Join</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Halaman Terkait</h4>
+                    <ul>
+                        <li><a href="profile.html">Lihat Divisi</a></li>
+                        <li><a href="materials.html">Pelajari Materi</a></li>
+                        <li><a href="#formulir">Isi Formulir</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>Kontak</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> SMKN 1 Banyuwangi<br>Jl. Wijaya Kusuma No. 1</p>
+                    <p><i class="fas fa-envelope"></i> laskarhijau@smkn1bwi.sch.id</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Laskar Hijau SMKN 1 Banyuwangi. Didirikan 5 Juni 2011.</p>
+                <p class="footer-credit">Hijaukan Bumi, Mulai dari Sekolah!</p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-icon"><i class="fas fa-check-circle"></i></div>
+            <h3>Pendaftaran Berhasil!</h3>
+            <p>Terima kasih telah mendaftar! Tim kami akan menghubungi kamu untuk informasi selanjutnya.</p>
+            <button class="btn btn-primary" type="button" onclick="closeModal()">Tutup</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

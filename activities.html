@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activities | Laskar Hijau SMKN 1 Banyuwangi</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body data-page="activities" class="inner-page">
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <div class="logo-img">
+                    <img src="images/logo-laskar-hijau.png" alt="Laskar Hijau">
+                </div>
+                <div class="logo-text">
+                    <h1>Laskar Hijau</h1>
+                    <p>SMKN 1 Banyuwangi</p>
+                </div>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="activities.html" class="active">Activities</a></li>
+                <li><a href="materials.html">Materials</a></li>
+                <li><a href="join.html">Join</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+            </ul>
+            <a href="join.html" class="btn btn-primary">Gabung Sekarang</a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Buka menu navigasi">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <section class="hero page-hero">
+        <div class="hero-bg">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <span class="badge"><i class="fas fa-seedling"></i> Activities Laskar Hijau</span>
+                <h1 class="hero-title">Program Kerja dan Aksi Nyata</h1>
+                <p class="hero-description">
+                    Semua kegiatan primer dan sekunder kini dipisah ke halaman khusus agar lebih rapi dan mudah diakses dari navbar.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="kegiatan">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Kegiatan Kami</span>
+                <h2 class="section-title">Program Kerja</h2>
+            </div>
+
+            <div class="kegiatan-tabs">
+                <button class="kegiatan-tab active" data-tab="primer">Kegiatan Primer</button>
+                <button class="kegiatan-tab" data-tab="sekunder">Kegiatan Sekunder</button>
+            </div>
+
+            <div class="kegiatan-content">
+                <div id="primer" class="kegiatan-panel active">
+                    <div class="kegiatan-grid">
+                        <div class="kegiatan-card">
+                            <div class="kegiatan-icon"><i class="fas fa-campground"></i></div>
+                            <h3>LDKSB dan Green Camp</h3>
+                            <span class="kegiatan-year">2018 dan 2019</span>
+                            <p>Latihan Dasar Kepemimpinan Sekolah Berwawasan Lingkungan dan perkemahan hijau</p>
+                        </div>
+                        <div class="kegiatan-card">
+                            <div class="kegiatan-icon"><i class="fas fa-tshirt"></i></div>
+                            <h3>Fashion Recycle</h3>
+                            <span class="kegiatan-year">2016</span>
+                            <p>Perlombaan fashion dengan bahan daur ulang</p>
+                        </div>
+                        <div class="kegiatan-card">
+                            <div class="kegiatan-icon"><i class="fas fa-broom"></i></div>
+                            <h3>Jumat Bersih</h3>
+                            <span class="kegiatan-year">2018 dan 2019</span>
+                            <p>Kegiatan membersihkan lingkungan sekolah setiap hari Jumat</p>
+                        </div>
+                        <div class="kegiatan-card">
+                            <div class="kegiatan-icon"><i class="fas fa-smoking-ban"></i></div>
+                            <h3>Bebas Asap</h3>
+                            <span class="kegiatan-year">2019</span>
+                            <p>Kampanye bebas rokok di lingkungan sekolah</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="sekunder" class="kegiatan-panel">
+                    <div class="kegiatan-grid">
+                        <div class="kegiatan-card">
+                            <div class="kegiatan-icon"><i class="fas fa-flask"></i></div>
+                            <h3>Workshop Pupuk</h3>
+                            <span class="kegiatan-year">2020</span>
+                            <p>Pelatihan pembuatan pupuk organik</p>
+                        </div>
+                        <div class="kegiatan-card">
+                            <div class="kegiatan-icon"><i class="fas fa-store"></i></div>
+                            <h3>Recycle Shop</h3>
+                            <span class="kegiatan-year">2018</span>
+                            <p>Toko penjualan produk daur ulang</p>
+                        </div>
+                        <div class="kegiatan-card">
+                            <div class="kegiatan-icon"><i class="fas fa-hands-helping"></i></div>
+                            <h3>Bakti Sosial</h3>
+                            <span class="kegiatan-year">2020</span>
+                            <p>Kegiatan sosial untuk masyarakat</p>
+                        </div>
+                        <div class="kegiatan-card">
+                            <div class="kegiatan-icon"><i class="fas fa-bottle-water"></i></div>
+                            <h3>Pelatihan Ecobrick dan Decopage Art</h3>
+                            <span class="kegiatan-year">2019</span>
+                            <p>Workshop pembuatan ecobrick dan kerajinan decopage</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="footer-logo-img">
+                            <img src="images/logo-laskar-hijau.png" alt="Laskar Hijau">
+                        </div>
+                        <div>
+                            <h3>Laskar Hijau</h3>
+                            <p>SMKN 1 Banyuwangi</p>
+                        </div>
+                    </div>
+                    <p class="footer-description">
+                        Pasukan pecinta dan pelestari lingkungan.
+                        Didirikan 5 Juni 2011 pada Hari Lingkungan Hidup Sedunia.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Menu</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="profile.html">Profile</a></li>
+                        <li><a href="activities.html">Activities</a></li>
+                        <li><a href="materials.html">Materials</a></li>
+                        <li><a href="join.html">Join</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Halaman Terkait</h4>
+                    <ul>
+                        <li><a href="gallery.html">Dokumentasi Kegiatan</a></li>
+                        <li><a href="materials.html">Materi Pembelajaran</a></li>
+                        <li><a href="join.html">Formulir Pendaftaran</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>Kontak</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> SMKN 1 Banyuwangi<br>Jl. Wijaya Kusuma No. 1</p>
+                    <p><i class="fas fa-envelope"></i> laskarhijau@smkn1bwi.sch.id</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Laskar Hijau SMKN 1 Banyuwangi. Didirikan 5 Juni 2011.</p>
+                <p class="footer-credit">Hijaukan Bumi, Mulai dari Sekolah!</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
